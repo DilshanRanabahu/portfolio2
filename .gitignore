@@ -23,6 +23,5 @@ dist-ssr
 *.sln
 *.sw?
 
-# Personal CV (contains private contact details)
+# Original CV with private contact details (public/ has a redacted copy)
 CV.pdf
-public/Dilshan-Ranabahu-CV.pdf
