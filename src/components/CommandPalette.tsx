@@ -1,6 +1,7 @@
-import { ArrowDownToLine, CornerDownLeft, FolderGit2, Hash, Mail, Moon, Search, Sun } from 'lucide-react'
+import { ArrowDownToLine, CornerDownLeft, FolderGit2, Hash, Mail, MessageCircle, Moon, Search, Sun } from 'lucide-react'
 import { type ComponentType, useEffect, useMemo, useRef, useState } from 'react'
 import { allProjects, profile } from '../data'
+import { openChat } from './ChatWidget'
 import { GithubIcon, LinkedinIcon } from './icons'
 
 type Item = { id: string; label: string; hint?: string; group: string; icon: ComponentType<{ className?: string }>; run: () => void }
@@ -31,6 +32,7 @@ export function CommandPalette({ open, onClose, dark, onToggleTheme }: Props) {
         icon: FolderGit2,
         run: () => go('#' + p.slug),
       })),
+      { id: 'chat', label: 'Ask about me', hint: 'AI chat', group: 'Actions', icon: MessageCircle, run: openChat },
       { id: 'theme', label: dark ? 'Switch to light theme' : 'Switch to dark theme', group: 'Actions', icon: dark ? Sun : Moon, run: onToggleTheme },
       {
         id: 'cv',

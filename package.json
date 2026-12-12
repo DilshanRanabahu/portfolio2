@@ -10,10 +10,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
     "@fontsource-variable/instrument-sans": "^5.3.1",
     "@fontsource-variable/noto-sans-sinhala": "^5.3.1",
     "@fontsource/instrument-serif": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
+    "@upstash/ratelimit": "^2.2.4",
+    "@upstash/redis": "^1.41.1",
+    "botid": "^1.5.15",
     "lucide-react": "^1.91.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

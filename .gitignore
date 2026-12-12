@@ -25,3 +25,9 @@ dist-ssr
 
 # Original CV with private contact details (public/ has a redacted copy)
 CV.pdf
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.vercel

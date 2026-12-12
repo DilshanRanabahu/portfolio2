@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Contact, Experience, Skills } from './components/About'
+import { ChatWidget } from './components/ChatWidget'
 import { CommandPalette } from './components/CommandPalette'
 import { Hero } from './components/Hero'
 import { Nav } from './components/Nav'
@@ -34,6 +35,7 @@ export default function App() {
         <Skills />
         <Contact />
       </main>
+      <ChatWidget />
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} dark={dark} onToggleTheme={toggle} />
     </>
   )
