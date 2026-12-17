@@ -4,7 +4,7 @@ export const profile = {
   name: 'Dilshan Ranabahu',
   role: 'Software Engineer',
   location: 'Colombo, Sri Lanka',
-  headline: 'I build AI that measures, explains and speaks Sinhala',
+  headline: 'I build computer vision, AI apps and fast desktop tools',
   intro:
     'Software engineer at Thullex, where I work on computer vision that measures garments on factory lines. Before that I interned at Entgra on real-time IoT platforms. On my own time I ship mobile apps, AI agents and GPU-accelerated desktop tools.',
   email: 'praveendilshanr@gmail.com',
