@@ -12,7 +12,7 @@ const suggestions = [
   { text: 'What is he working on now?' },
   { text: 'Which projects use React?' },
   { text: 'Tell me about the Money app' },
-  { text: 'මොන වගේ projects ද කරලා තියෙන්නේ?', si: true },
+  { text: 'What kind of projects has he built?' },
 ]
 
 const hasSinhala = (s: string) => /[඀-෿]/.test(s)
@@ -198,7 +198,7 @@ export function ChatWidget() {
                       <button
                         type="button"
                         onClick={() => void send(s.text)}
-                        className={`rounded-lg border border-line px-3 py-2 text-left text-sm transition-colors hover:border-line-strong hover:bg-raised ${s.si ? 'font-si' : ''}`}
+                        className="rounded-lg border border-line px-3 py-2 text-left text-sm transition-colors hover:border-line-strong hover:bg-raised"
                       >
                         {s.text}
                       </button>

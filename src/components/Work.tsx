@@ -135,7 +135,7 @@ function Visual({ project: p }: { project: Project }) {
   )
 }
 
-// A lab report on a desk at night, with the analyzer's Sinhala summary resting beside it.
+// A lab report on a desk at night, with the analyzer's summary resting beside it.
 function HealthPipeline() {
   const steps = [
     { icon: ScanText, name: 'Reader' },
@@ -175,9 +175,9 @@ function HealthPipeline() {
             Hemoglobin <span className="text-accent tabular-nums">10.9 g/dL</span> · 12.0–15.5
           </p>
         </div>
-        <p className="mt-2 font-si text-[15px] leading-[1.8]" lang="si">
-          ඔබේ Hemoglobin අගය සාමාන්‍ය මට්ටමට වඩා ටිකක් අඩුයි. මෙය යකඩ ඌනතාවයක ලක්ෂණයක් විය හැකි නිසා
-          වෛද්‍යවරයෙකු හමුවී උපදෙස් ලබාගන්න.
+        <p className="mt-2 text-[15px] leading-[1.7]">
+          Your hemoglobin is a little below the normal range. This can be a sign of iron deficiency, so please see a
+          doctor for advice.
         </p>
       </div>
     </>

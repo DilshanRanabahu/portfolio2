@@ -146,7 +146,7 @@ export const featured: Project[] = [
     metrics: [
       { value: '3', label: 'AI agents' },
       { value: 'PDF + image', label: 'report input' },
-      { value: 'සිංහල', label: 'patient-friendly output' },
+      { value: 'Sinhala', label: 'patient-friendly output' },
     ],
     stack: ['Python', 'FastAPI', 'CrewAI', 'React', 'SQLite'],
     categories: ['AI', 'Web'],
